@@ -92,7 +92,7 @@ await runBars({
     // Normal entry is a confirmed breakout in a sane ATR band.
     // Late pacing (minimum-trade guardrail) relaxes to reclaiming
     // the 10h midline, at a smaller size.
-    const pacing = (scored >= 36 && sent < 6) || (scored >= 52 && sent < 8);
+    const pacing = (scored >= 24 && sent < 4) || (scored >= 40 && sent < 6) || (scored >= 52 && sent < 8);
     const want =
       breakout && atrPct >= 0.003 && atrPct <= 0.04 ? 0.55
       : pacing && sent < 9 && last.c > mid10 && atrPct <= 0.05 ? 0.22
